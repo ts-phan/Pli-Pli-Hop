@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Pli Pli Hop !",
+  "short_name": "Pli Pli Hop",
+  "description": "La grande tournée du facteur en papier : un jeu de course en 6 mondes et 30 niveaux, jouable sans réseau.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#7fd0f5",
+  "theme_color": "#2fa9e6",
+  "categories": ["games", "kids"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,4 @@
+# Site statique, rien à fabriquer.
+[build]
+  publish = "."
+  command = ""
